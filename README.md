@@ -23,7 +23,7 @@ A fast, keyboard-driven **terminal app** for keeping track of money you lend to 
 ### Option 1: pip (needs Python 3.9+ and Git)
 
 ```bash
-pip install git+https://github.com/RadioPluto/money-tracker.git
+pip install git+https://github.com/RadioPluto/MoneyTracker.git
 ```
 
 Then run:
