@@ -23,7 +23,7 @@ A fast, keyboard-driven **terminal app** for keeping track of money you lend to 
 ### Option 1: pip (needs Python 3.9+ and Git)
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/money-tracker.git
+pip install git+https://github.com/RadioPluto/money-tracker.git
 ```
 
 Then run:
@@ -35,17 +35,17 @@ money-tracker
 Tip: [`pipx`](https://pipx.pypa.io) keeps command-line apps isolated:
 
 ```bash
-pipx install git+https://github.com/YOUR_USERNAME/money-tracker.git
+pipx install git+https://github.com/RadioPluto/money-tracker.git
 ```
 
 ### Option 2: Windows executable
 
-Download `MoneyTracker.exe` from the [Releases](https://github.com/YOUR_USERNAME/money-tracker/releases) page and run it from **Windows Terminal** or **PowerShell**. No Python needed.
+Download `MoneyTracker.exe` from the [Releases](https://github.com/RadioPluto/money-tracker/releases) page and run it from **Windows Terminal** or **PowerShell**. No Python needed.
 
 ### Option 3: Run from source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/money-tracker.git
+git clone https://github.com/RadioPluto/money-tracker.git
 cd money-tracker
 pip install textual
 python money_tracker.py
