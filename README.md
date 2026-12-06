@@ -20,29 +20,11 @@ A fast, keyboard-driven **terminal app** for keeping track of money you lend to 
 
 ## Installation
 
-### Option 1: pip (needs Python 3.9+ and Git)
-
-```bash
-pip install git+https://github.com/RadioPluto/MoneyTracker.git
-```
-
-Then run:
-
-```bash
-money-tracker
-```
-
-Tip: [`pipx`](https://pipx.pypa.io) keeps command-line apps isolated:
-
-```bash
-pipx install git+https://github.com/RadioPluto/money-tracker.git
-```
-
-### Option 2: Windows executable
+### Option 1: Windows executable
 
 Download `MoneyTracker.exe` from the [Releases](https://github.com/RadioPluto/money-tracker/releases) page and run it from **Windows Terminal** or **PowerShell**. No Python needed.
 
-### Option 3: Run from source
+### Option 2: Run from source
 
 ```bash
 git clone https://github.com/RadioPluto/money-tracker.git
