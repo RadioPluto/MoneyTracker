@@ -22,12 +22,12 @@ A fast, keyboard-driven **terminal app** for keeping track of money you lend to 
 
 ### Option 1: Windows executable
 
-Download `MoneyTracker.exe` from the [Releases](https://github.com/RadioPluto/money-tracker/releases) page and run it from **Windows Terminal** or **PowerShell**. No Python needed.
+Download `MoneyTracker.exe` from the [Releases](https://github.com/RadioPluto/MoneyTracker/releases/tag/v2026.12.06) page and run it from **Windows Terminal** or **PowerShell**. No Python needed.
 
 ### Option 2: Run from source
 
 ```bash
-git clone https://github.com/RadioPluto/money-tracker.git
+git clone "https://github.com/RadioPluto/MoneyTracker.git"
 cd money-tracker
 pip install textual
 python money_tracker.py
